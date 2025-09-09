@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy Draft Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Home Screen -->
+        <div id="homeScreen" class="screen active">
+            <div class="league-setup">
+                <div class="setup-form">
+                    <h2>League Settings</h2>
+                    <div class="form-group">
+                        <label for="numTeams">Number of Teams:</label>
+                        <select id="numTeams" class="form-input">
+                            <option value="8">8 Teams</option>
+                            <option value="10">10 Teams</option>
+                            <option value="12" selected>12 Teams</option>
+                            <option value="14">14 Teams</option>
+                            <option value="16">16 Teams</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="myPick">Your Draft Position:</label>
+                        <select id="myPick" class="form-input">
+                            <option value="1">1st Pick</option>
+                            <option value="2">2nd Pick</option>
+                            <option value="3">3rd Pick</option>
+                            <option value="4">4th Pick</option>
+                            <option value="5">5th Pick</option>
+                            <option value="6">6th Pick</option>
+                            <option value="7">7th Pick</option>
+                            <option value="8">8th Pick</option>
+                            <option value="9">9th Pick</option>
+                            <option value="10">10th Pick</option>
+                            <option value="11">11th Pick</option>
+                            <option value="12">12th Pick</option>
+                        </select>
+                    </div>
+                    <button id="startDraft" class="start-btn">Start Draft</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Draft Screen -->
+        <div id="draftScreen" class="screen">
+            <!-- Future Picks Tracker -->
+            <div class="future-picks">
+                <h3>Next 12 Picks</h3>
+                <div id="picksTracker" class="picks-container"></div>
+            </div>
+
+            <!-- Tab Navigation -->
+            <div class="tab-navigation">
+                <button class="tab-btn active" data-tab="players">Available Players</button>
+                <button class="tab-btn" data-tab="draftBoard">Draft Board</button>
+            </div>
+
+            <!-- Players Tab -->
+            <div id="playersTab" class="tab-content active">
+                <div class="controls">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Search players by name..." class="search-input">
+                        <button id="clearSearch" class="clear-btn">Clear</button>
+                    </div>
+                    <div class="filter-container">
+                        <select id="positionFilter" class="position-filter">
+                            <option value="">All Positions</option>
+                            <option value="QB">QB</option>
+                            <option value="RB">RB</option>
+                            <option value="WR">WR</option>
+                            <option value="TE">TE</option>
+                        </select>
+                        <select id="tierFilter" class="tier-filter">
+                            <option value="">All Tiers</option>
+                            <option value="1">Tier 1</option>
+                            <option value="2">Tier 2</option>
+                            <option value="3">Tier 3</option>
+                            <option value="4">Tier 4</option>
+                            <option value="5">Tier 5</option>
+                            <option value="6">Tier 6</option>
+                            <option value="7">Tier 7</option>
+                            <option value="8">Tier 8</option>
+                        </select>
+                    </div>
+                    <div class="sort-container">
+                        <button id="rankSort" class="sort-btn active">Sort by Rank</button>
+                        <button id="adpSort" class="sort-btn">Sort by ADP</button>
+                    </div>
+                </div>
+
+                <div class="players-container">
+                    <div id="playersList" class="players-list"></div>
+                </div>
+
+                <div class="actions">
+                    <button id="resetAll" class="reset-btn">Reset All Drafted</button>
+                    <button id="exportDrafted" class="export-btn">Export Drafted Players</button>
+                    <button id="backToHome" class="back-btn">Back to Home</button>
+                </div>
+            </div>
+
+            <!-- Draft Board Tab -->
+            <div id="draftBoardTab" class="tab-content">
+                <div class="draft-board-container">
+                    <div id="draftBoard" class="draft-board"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
