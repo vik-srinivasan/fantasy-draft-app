@@ -2,6 +2,9 @@
 
 A modern, feature-rich web application for managing fantasy football drafts with FantasyPros rankings and ADP data.
 
+<img width="913" height="877" alt="Screenshot 2025-09-09 at 6 03 53 PM" src="https://github.com/user-attachments/assets/a4f5e1ef-fdb4-4642-878f-53207c52143a" />
+<img width="917" height="816" alt="Screenshot 2025-09-09 at 6 04 06 PM" src="https://github.com/user-attachments/assets/0574c4fd-a7d6-4e62-9a12-ee5beb05af6e" />
+
 ## 🏈 Features
 
 ### **Core Functionality**
